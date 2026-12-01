@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "name": "Broadcom",
   "sector": "semiconductors",
-  "last_updated": "2026-11-28T02:57:42.239774+00:00",
+  "last_updated": "2026-12-01T00:35:49.274254+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1793,8 +1793,57 @@
       },
       "dedupe_key": "d3ce7702b086bf3f",
       "timestamp": "2026-11-27T20:27:33.354125+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~319.76 (2 prior touches) and closed back above it (reaction confirmed). Stop ~300.48, target ~395.76 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 319.765,
+        "zone_touches": 2,
+        "date": "2026-11-30",
+        "fires": true,
+        "stop_loss": 300.48,
+        "take_profit": 395.76,
+        "entry_reference_price": 324.29999
+      },
+      "dedupe_key": "b21df5a5219a61a7",
+      "timestamp": "2026-12-01T00:35:49.274254+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator sell turn (value 0.104) -- watch closer, not a standalone trigger, invalidation level ~341.79.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "sell",
+        "value": 0.104,
+        "invalidation_level": 341.79,
+        "date": "2026-11-30",
+        "fires": false
+      },
+      "dedupe_key": "be29733c764de92f",
+      "timestamp": "2026-12-01T00:35:49.274254+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-11-30",
+        "fires": false
+      },
+      "dedupe_key": "da366b9ffe49eb47",
+      "timestamp": "2026-12-01T00:35:49.274254+00:00"
     }
   ],
-  "last_price": 312.34,
-  "last_price_date": "2026-11-27"
+  "last_price": 324.29999,
+  "last_price_date": "2026-11-30"
 }

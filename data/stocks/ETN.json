@@ -2,7 +2,7 @@
   "ticker": "ETN",
   "name": "Eaton",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-11-28T02:57:42.201961+00:00",
+  "last_updated": "2026-12-01T00:35:49.236112+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1417,8 +1417,22 @@
       },
       "dedupe_key": "9b28b33b85e8424e",
       "timestamp": "2026-11-27T20:27:33.316389+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (16.4%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 16.4,
+        "close": 330.45999,
+        "low_52w": 301.42999,
+        "high_52w": 478.0
+      },
+      "dedupe_key": "b0b9faaa4d1c50a3",
+      "timestamp": "2026-12-01T00:35:49.236112+00:00"
     }
   ],
-  "last_price": 325.92001,
-  "last_price_date": "2026-11-27"
+  "last_price": 330.45999,
+  "last_price_date": "2026-11-30"
 }
