@@ -2,7 +2,7 @@
   "ticker": "PWR",
   "name": "Quanta Services",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-01T00:35:49.239550+00:00",
+  "last_updated": "2026-12-02T09:42:03.338346+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1639,8 +1639,42 @@
       },
       "dedupe_key": "5bf9d938b1b5e3db",
       "timestamp": "2026-11-26T03:18:43.252089+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~600.51 (3 prior touches) and closed back above it (reaction confirmed). Stop ~564.41, target ~916.49 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 600.5100066666668,
+        "zone_touches": 3,
+        "date": "2026-12-01",
+        "fires": true,
+        "stop_loss": 564.41,
+        "take_profit": 916.49,
+        "entry_reference_price": 652.42999
+      },
+      "dedupe_key": "5c2e84f1556831d0",
+      "timestamp": "2026-12-02T09:42:03.338346+00:00"
+    },
+    {
+      "category": "macro",
+      "type": "macro_sector_turning",
+      "fires": false,
+      "description": "Sector 'ai_data_center_infra' macro signal (power demand): \"Vietnam seeks to speed up rooftop solar development as power demand rises - Reuters\" -- confirm before treating the macro gate as open.",
+      "details": {
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDBvc0IxUXlELVRoeHRibGlFeXEzbHBsQ0tOUk9odmNwbXV5LTREZFZTcTF5eVpIVDh3U25Ga0JPeVc5UUxNblBFdTNCd1BqaHJuLVVlLXhxR2hsQ01JOWhhOUIzUGdrdmhOQzZoSDRRbVRSREtyRlY4MDdsTWowWjh4NVM4WW9TbTd6ak1GdU9lcVdYdXZxVElWZVlnMUgydThDX1cxVXAyeDdtMDVPb3l0NmNsS09hRWdV?oc=5",
+        "title": "Vietnam seeks to speed up rooftop solar development as power demand rises - Reuters",
+        "matched": [
+          "power demand"
+        ],
+        "published": "2026-12-01T03:59:00+00:00"
+      },
+      "dedupe_key": "c2178d138a353f91",
+      "timestamp": "2026-12-02T09:42:03.338346+00:00"
     }
   ],
-  "last_price": 596.25,
-  "last_price_date": "2026-11-30"
+  "last_price": 652.42999,
+  "last_price_date": "2026-12-01"
 }

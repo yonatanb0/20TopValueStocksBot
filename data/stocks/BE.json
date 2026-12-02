@@ -2,7 +2,7 @@
   "ticker": "BE",
   "name": "Bloom Energy",
   "sector": "clean_energy",
-  "last_updated": "2026-12-01T00:35:49.229561+00:00",
+  "last_updated": "2026-12-02T09:42:03.325662+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -937,8 +937,26 @@
       },
       "dedupe_key": "cbefc954236dd50f",
       "timestamp": "2026-11-21T00:57:45.563505+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": true,
+      "description": "Closed above 20-day range high (220.50) on 2026-12-01 with 2.2x avg volume (confirmed). Stop ~197.66, target ~315.9 (3:1 reward:risk).",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-01",
+        "range_high": 220.5,
+        "close": 227.22,
+        "volume_multiple": 2.2403379752777344,
+        "fires": true,
+        "stop_loss": 197.66,
+        "take_profit": 315.9
+      },
+      "dedupe_key": "976d41783cda946b",
+      "timestamp": "2026-12-02T09:42:03.325662+00:00"
     }
   ],
-  "last_price": 192.42,
-  "last_price_date": "2026-11-30"
+  "last_price": 227.22,
+  "last_price_date": "2026-12-01"
 }

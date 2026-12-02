@@ -2,7 +2,7 @@
   "ticker": "MDT",
   "name": "Medtronic",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-01T00:35:49.243003+00:00",
+  "last_updated": "2026-12-02T09:42:03.342682+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -880,8 +880,23 @@
       },
       "dedupe_key": "2793236ca13481e3",
       "timestamp": "2026-12-01T00:35:49.243003+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-01",
+        "fires": false
+      },
+      "dedupe_key": "b544f4e4614df320",
+      "timestamp": "2026-12-02T09:42:03.342682+00:00"
     }
   ],
-  "last_price": 94.74,
-  "last_price_date": "2026-11-30"
+  "last_price": 93.11,
+  "last_price_date": "2026-12-01"
 }
