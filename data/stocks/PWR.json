@@ -2,7 +2,7 @@
   "ticker": "PWR",
   "name": "Quanta Services",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-02T09:42:03.338346+00:00",
+  "last_updated": "2026-12-03T14:04:19.623071+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1673,8 +1673,42 @@
       },
       "dedupe_key": "c2178d138a353f91",
       "timestamp": "2026-12-02T09:42:03.338346+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (658.60) on 2026-12-02 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-02",
+        "range_high": 658.59998,
+        "close": 679.75,
+        "volume_multiple": 1.0584551112480844,
+        "fires": false
+      },
+      "dedupe_key": "34205b39a3ed7f1b",
+      "timestamp": "2026-12-03T14:04:19.623071+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~600.51 (3 prior touches) and closed back above it (reaction confirmed). Stop ~563.7, target ~1027.9 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 600.5100066666668,
+        "zone_touches": 3,
+        "date": "2026-12-02",
+        "fires": true,
+        "stop_loss": 563.7,
+        "take_profit": 1027.9,
+        "entry_reference_price": 679.75
+      },
+      "dedupe_key": "8da1a34df084d882",
+      "timestamp": "2026-12-03T14:04:19.623071+00:00"
     }
   ],
-  "last_price": 652.42999,
-  "last_price_date": "2026-12-01"
+  "last_price": 679.75,
+  "last_price_date": "2026-12-02"
 }

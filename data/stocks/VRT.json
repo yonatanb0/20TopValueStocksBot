@@ -2,7 +2,7 @@
   "ticker": "VRT",
   "name": "Vertiv",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-02T09:42:03.329496+00:00",
+  "last_updated": "2026-12-03T14:04:19.615965+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1586,8 +1586,24 @@
       },
       "dedupe_key": "59f13227f3f903b4",
       "timestamp": "2026-12-02T09:42:03.329496+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator buy turn (value -0.078) -- watch closer, not a standalone trigger, invalidation level ~184.79.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "buy",
+        "value": -0.078,
+        "invalidation_level": 184.79,
+        "date": "2026-12-02",
+        "fires": false
+      },
+      "dedupe_key": "a792f9b3e1b28334",
+      "timestamp": "2026-12-03T14:04:19.615965+00:00"
     }
   ],
-  "last_price": 202.64999,
-  "last_price_date": "2026-12-01"
+  "last_price": 202.97,
+  "last_price_date": "2026-12-02"
 }

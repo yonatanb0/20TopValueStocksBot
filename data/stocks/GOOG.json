@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "name": "Alphabet",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-02T09:42:03.300834+00:00",
+  "last_updated": "2026-12-03T14:04:19.592403+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1601,8 +1601,22 @@
       },
       "dedupe_key": "d9ad767354ecaa91",
       "timestamp": "2026-11-27T20:27:33.289231+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (19.3%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 19.3,
+        "close": 288.48999,
+        "low_52w": 260.69199,
+        "high_52w": 404.47
+      },
+      "dedupe_key": "4593dd0d44429e97",
+      "timestamp": "2026-12-03T14:04:19.592403+00:00"
     }
   ],
-  "last_price": 296.60001,
-  "last_price_date": "2026-12-01"
+  "last_price": 288.48999,
+  "last_price_date": "2026-12-02"
 }

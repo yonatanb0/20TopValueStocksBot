@@ -2,7 +2,7 @@
   "ticker": "BSX",
   "name": "Boston Scientific",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-02T09:42:03.346599+00:00",
+  "last_updated": "2026-12-03T14:04:19.630478+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -2601,8 +2601,38 @@
       },
       "dedupe_key": "02019bac87afed51",
       "timestamp": "2026-12-02T09:42:03.346599+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator buy turn (value -0.038) -- watch closer, not a standalone trigger, invalidation level ~42.49.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "buy",
+        "value": -0.038,
+        "invalidation_level": 42.49,
+        "date": "2026-12-02",
+        "fires": false
+      },
+      "dedupe_key": "cb913bac5702f647",
+      "timestamp": "2026-12-03T14:04:19.630478+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (7.3%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 7.3,
+        "close": 44.09,
+        "low_52w": 39.57,
+        "high_52w": 101.82
+      },
+      "dedupe_key": "c55a13e7b707a2ec",
+      "timestamp": "2026-12-03T14:04:19.630478+00:00"
     }
   ],
-  "last_price": 44.32,
-  "last_price_date": "2026-12-01"
+  "last_price": 44.09,
+  "last_price_date": "2026-12-02"
 }
