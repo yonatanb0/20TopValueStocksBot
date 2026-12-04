@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "name": "Broadcom",
   "sector": "semiconductors",
-  "last_updated": "2026-12-04T08:40:00.525854+00:00",
+  "last_updated": "2026-12-04T20:03:07.581049+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1896,8 +1896,22 @@
       },
       "dedupe_key": "f0401f671b276938",
       "timestamp": "2026-12-04T08:40:00.525854+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (17.6%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 17.6,
+        "close": 316.27,
+        "low_52w": 278.0,
+        "high_52w": 495.0
+      },
+      "dedupe_key": "8214f7ac9b168a59",
+      "timestamp": "2026-12-04T20:03:07.581049+00:00"
     }
   ],
-  "last_price": 344.079987,
-  "last_price_date": "2026-12-03"
+  "last_price": 316.27,
+  "last_price_date": "2026-12-04"
 }

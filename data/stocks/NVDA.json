@@ -2,7 +2,7 @@
   "ticker": "NVDA",
   "name": "NVIDIA",
   "sector": "semiconductors",
-  "last_updated": "2026-12-04T08:40:00.452326+00:00",
+  "last_updated": "2026-12-04T20:03:07.540702+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1746,8 +1746,22 @@
       },
       "dedupe_key": "1dda9bcdbe411ca0",
       "timestamp": "2026-11-26T03:18:43.223293+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (11.7%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 11.7,
+        "close": 138.46,
+        "low_52w": 124.5,
+        "high_52w": 243.37
+      },
+      "dedupe_key": "547804fc93cd61fe",
+      "timestamp": "2026-12-04T20:03:07.540702+00:00"
     }
   ],
-  "last_price": 150.57001,
-  "last_price_date": "2026-12-03"
+  "last_price": 138.46,
+  "last_price_date": "2026-12-04"
 }

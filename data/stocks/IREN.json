@@ -2,7 +2,7 @@
   "ticker": "IREN",
   "name": "IREN Limited",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-04T08:40:00.506232+00:00",
+  "last_updated": "2026-12-04T20:03:07.570109+00:00",
   "signal_log": [
     {
       "category": "macro",
@@ -1387,8 +1387,22 @@
       },
       "dedupe_key": "de3cf8edef499bc8",
       "timestamp": "2026-12-04T08:40:00.506232+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (5.4%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 5.4,
+        "close": 14.565,
+        "low_52w": 11.343,
+        "high_52w": 70.707
+      },
+      "dedupe_key": "93a863e4f1af3cdf",
+      "timestamp": "2026-12-04T20:03:07.570109+00:00"
     }
   ],
-  "last_price": 16.3,
-  "last_price_date": "2026-12-03"
+  "last_price": 14.565,
+  "last_price_date": "2026-12-04"
 }
