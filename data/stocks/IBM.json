@@ -2,7 +2,7 @@
   "ticker": "IBM",
   "name": "IBM",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-03T14:04:19.608900+00:00",
+  "last_updated": "2026-12-04T08:40:00.466838+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1479,8 +1479,26 @@
       },
       "dedupe_key": "ad97dce1cbe33268",
       "timestamp": "2026-12-01T00:35:49.225832+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": true,
+      "description": "Closed above 20-day range high (258.59) on 2026-12-03 with 3.1x avg volume (confirmed). Stop ~250.35, target ~347.63 (3:1 reward:risk).",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-03",
+        "range_high": 258.59,
+        "close": 274.67001,
+        "volume_multiple": 3.0907263217078698,
+        "fires": true,
+        "stop_loss": 250.35,
+        "take_profit": 347.63
+      },
+      "dedupe_key": "7d84210d71e42406",
+      "timestamp": "2026-12-04T08:40:00.466838+00:00"
     }
   ],
-  "last_price": 252.66,
-  "last_price_date": "2026-12-02"
+  "last_price": 274.67001,
+  "last_price_date": "2026-12-03"
 }

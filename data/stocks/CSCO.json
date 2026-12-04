@@ -2,7 +2,7 @@
   "ticker": "CSCO",
   "name": "Cisco",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-03T14:04:19.605492+00:00",
+  "last_updated": "2026-12-04T08:40:00.462372+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1469,8 +1469,42 @@
       },
       "dedupe_key": "0bd88b44d4ef149d",
       "timestamp": "2026-11-24T21:41:29.625212+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (105.08) on 2026-12-03 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-03",
+        "range_high": 105.080002,
+        "close": 109.059998,
+        "volume_multiple": 1.4443323722521262,
+        "fires": false
+      },
+      "dedupe_key": "6c52ea0a1254a38d",
+      "timestamp": "2026-12-04T08:40:00.462372+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~104.05 (2 prior touches) and closed back above it (reaction confirmed). Stop ~99.94, target ~136.42 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 104.045,
+        "zone_touches": 2,
+        "date": "2026-12-03",
+        "fires": true,
+        "stop_loss": 99.94,
+        "take_profit": 136.42,
+        "entry_reference_price": 109.059998
+      },
+      "dedupe_key": "73490dbb9e19a33c",
+      "timestamp": "2026-12-04T08:40:00.462372+00:00"
     }
   ],
-  "last_price": 101.44,
-  "last_price_date": "2026-12-02"
+  "last_price": 109.059998,
+  "last_price_date": "2026-12-03"
 }

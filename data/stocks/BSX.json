@@ -2,7 +2,7 @@
   "ticker": "BSX",
   "name": "Boston Scientific",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-03T14:04:19.630478+00:00",
+  "last_updated": "2026-12-04T08:40:00.492010+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -2631,8 +2631,40 @@
       },
       "dedupe_key": "c55a13e7b707a2ec",
       "timestamp": "2026-12-03T14:04:19.630478+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~42.73 (3 prior touches) and closed back above it (reaction confirmed). Stop ~41.24, target ~52.68 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 42.73,
+        "zone_touches": 3,
+        "date": "2026-12-03",
+        "fires": true,
+        "stop_loss": 41.24,
+        "take_profit": 52.68,
+        "entry_reference_price": 44.099998
+      },
+      "dedupe_key": "d6f1d04de9c26a04",
+      "timestamp": "2026-12-04T08:40:00.492010+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (7.4%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 7.4,
+        "close": 44.099998,
+        "low_52w": 39.57,
+        "high_52w": 100.9
+      },
+      "dedupe_key": "e313050e0419d947",
+      "timestamp": "2026-12-04T08:40:00.492010+00:00"
     }
   ],
-  "last_price": 44.09,
-  "last_price_date": "2026-12-02"
+  "last_price": 44.099998,
+  "last_price_date": "2026-12-03"
 }
