@@ -2,7 +2,7 @@
   "ticker": "NVDA",
   "name": "NVIDIA",
   "sector": "semiconductors",
-  "last_updated": "2026-12-05T02:28:56.094514+00:00",
+  "last_updated": "2026-12-08T00:57:05.210157+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1775,8 +1775,37 @@
       },
       "dedupe_key": "4617fe6a28dab7ba",
       "timestamp": "2026-12-05T02:28:56.094514+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (5.4%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 5.4,
+        "close": 130.87,
+        "low_52w": 124.5,
+        "high_52w": 243.37
+      },
+      "dedupe_key": "fb092d338213b732",
+      "timestamp": "2026-12-08T00:57:05.210157+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Distribution volume detected. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": true,
+        "trendline_break": false,
+        "date": "2026-12-07",
+        "fires": false
+      },
+      "dedupe_key": "739965cda0741503",
+      "timestamp": "2026-12-08T00:57:05.210157+00:00"
     }
   ],
-  "last_price": 138.81,
-  "last_price_date": "2026-12-04"
+  "last_price": 130.87,
+  "last_price_date": "2026-12-07"
 }
