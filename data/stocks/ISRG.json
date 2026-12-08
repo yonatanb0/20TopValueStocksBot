@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "name": "Intuitive Surgical",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-08T00:57:05.245894+00:00",
+  "last_updated": "2026-12-08T22:46:07.900319+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -1467,8 +1467,42 @@
       },
       "dedupe_key": "94d9fed13631f105",
       "timestamp": "2026-11-27T20:27:33.331249+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~411.65 (2 prior touches) and closed back above it (reaction confirmed). Stop ~398.39, target ~497.43 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 411.654995,
+        "zone_touches": 2,
+        "date": "2026-12-08",
+        "fires": true,
+        "stop_loss": 398.39,
+        "take_profit": 497.43,
+        "entry_reference_price": 423.14999
+      },
+      "dedupe_key": "54b5049ff57f6445",
+      "timestamp": "2026-12-08T22:46:07.900319+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator buy turn (value -0.979) -- watch closer, not a standalone trigger, invalidation level ~405.26.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "buy",
+        "value": -0.979,
+        "invalidation_level": 405.26,
+        "date": "2026-12-08",
+        "fires": false
+      },
+      "dedupe_key": "e40940f80f7f2715",
+      "timestamp": "2026-12-08T22:46:07.900319+00:00"
     }
   ],
-  "last_price": 419.32999,
-  "last_price_date": "2026-12-07"
+  "last_price": 423.14999,
+  "last_price_date": "2026-12-08"
 }

@@ -2,7 +2,7 @@
   "ticker": "INTC",
   "name": "Intel",
   "sector": "semiconductors",
-  "last_updated": "2026-12-08T00:57:05.206786+00:00",
+  "last_updated": "2026-12-08T22:46:07.860183+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -842,8 +842,22 @@
       },
       "dedupe_key": "c2f35d4e62012f37",
       "timestamp": "2026-12-08T00:57:05.206786+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (19.0%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 19.0,
+        "close": 55.315,
+        "low_52w": 34.95,
+        "high_52w": 142.35001
+      },
+      "dedupe_key": "4cd6004f6d378615",
+      "timestamp": "2026-12-08T22:46:07.860183+00:00"
     }
   ],
-  "last_price": 55.64,
-  "last_price_date": "2026-12-07"
+  "last_price": 55.315,
+  "last_price_date": "2026-12-08"
 }
