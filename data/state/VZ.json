@@ -1,17 +1,10 @@
 {
   "ticker": "VZ",
-  "last_updated": "2026-12-08T22:46:18.203757+00:00",
+  "last_updated": "2026-12-10T01:55:13.017104+00:00",
   "has_thesis": false,
-  "position": {
-    "ticker": "VZ",
-    "held": false,
-    "shares": 0,
-    "avg_cost": null,
-    "market_value": 0,
-    "unrealized_pnl": 0
-  },
+  "position": null,
   "price_vs_plan": {
-    "current_price": 49.035,
+    "current_price": 48.4,
     "entry_price": null,
     "stop_price": null,
     "target_price": null,
@@ -21,37 +14,37 @@
     "atr_units_from_stop": null
   },
   "trend": {
-    "sma20": 47.02,
-    "sma20_slope_5d_pct": 1.31,
+    "sma20": 47.12,
+    "sma20_slope_5d_pct": 1.25,
     "price_vs_sma20": "above",
-    "sma50": 45.69,
-    "sma50_slope_5d_pct": 0.33,
+    "sma50": 45.74,
+    "sma50_slope_5d_pct": 0.37,
     "price_vs_sma50": "above",
     "sma200": 47.11,
-    "sma200_slope_5d_pct": -0.03,
+    "sma200_slope_5d_pct": -0.04,
     "price_vs_sma200": "above"
   },
   "volatility": {
-    "atr14": 1.11,
-    "atr14_pct_of_price": 2.26,
-    "realized_vol_20d_annualized_pct": 15.41
+    "atr14": 1.13,
+    "atr14_pct_of_price": 2.33,
+    "realized_vol_20d_annualized_pct": 16.39
   },
   "range": {
     "high_20d": 49.56,
     "low_20d": 45.08,
-    "high_60d": 51.67,
+    "high_60d": 51.56,
     "low_60d": 40.81
   },
   "momentum": {
-    "rsi14": 67.58
+    "rsi14": 61.24
   },
   "volume": {
-    "up_down_volume_ratio_20d": 1.1
+    "up_down_volume_ratio_20d": 0.88
   },
   "consolidation": {
     "range_width_pct": 9.94,
-    "distance_from_high_pct": -1.06,
-    "distance_from_low_pct": 8.77
+    "distance_from_high_pct": -2.34,
+    "distance_from_low_pct": 7.36
   },
   "catalysts_and_review": {
     "next_earnings_date_approx": null,
@@ -61,8 +54,8 @@
   },
   "fundamentals": {
     "forward_pe": 8.49024,
-    "ev_ebitda_ttm": 7.4163,
-    "implied_forward_eps": 5.7755,
+    "ev_ebitda_ttm": 7.4523,
+    "implied_forward_eps": 5.7007,
     "estimate_revision_direction": "insufficient_history",
     "estimate_revision_pct": null,
     "estimate_baseline_date": "2026-11-17",
@@ -70,7 +63,7 @@
   },
   "turtle": {
     "gate_open": false,
-    "n": 1.109,
+    "n": 1.123,
     "system1": {
       "state": {
         "state": {
@@ -206,21 +199,24 @@
                                                                                                                                                                                                                                                                             "state": {
                                                                                                                                                                                                                                                                               "state": {
                                                                                                                                                                                                                                                                                 "state": {
-                                                                                                                                                                                                                                                                                  "status": "open",
-                                                                                                                                                                                                                                                                                  "entry_date": "2026-09-14",
-                                                                                                                                                                                                                                                                                  "entry_price": 51.29,
-                                                                                                                                                                                                                                                                                  "n_at_entry": 0.9754695507320713,
-                                                                                                                                                                                                                                                                                  "exit_date": null,
-                                                                                                                                                                                                                                                                                  "exit_price": null,
-                                                                                                                                                                                                                                                                                  "outcome": null
+                                                                                                                                                                                                                                                                                  "state": {
+                                                                                                                                                                                                                                                                                    "status": "open",
+                                                                                                                                                                                                                                                                                    "entry_date": "2026-09-14",
+                                                                                                                                                                                                                                                                                    "entry_price": 51.29,
+                                                                                                                                                                                                                                                                                    "n_at_entry": 0.9754695507320713,
+                                                                                                                                                                                                                                                                                    "exit_date": null,
+                                                                                                                                                                                                                                                                                    "exit_price": null,
+                                                                                                                                                                                                                                                                                    "outcome": null
+                                                                                                                                                                                                                                                                                  },
+                                                                                                                                                                                                                                                                                  "signal": {
+                                                                                                                                                                                                                                                                                    "resolution": null,
+                                                                                                                                                                                                                                                                                    "entry_fired": true,
+                                                                                                                                                                                                                                                                                    "filtered": false,
+                                                                                                                                                                                                                                                                                    "entry_price": 51.29,
+                                                                                                                                                                                                                                                                                    "system": "system1"
+                                                                                                                                                                                                                                                                                  }
                                                                                                                                                                                                                                                                                 },
-                                                                                                                                                                                                                                                                                "signal": {
-                                                                                                                                                                                                                                                                                  "resolution": null,
-                                                                                                                                                                                                                                                                                  "entry_fired": true,
-                                                                                                                                                                                                                                                                                  "filtered": false,
-                                                                                                                                                                                                                                                                                  "entry_price": 51.29,
-                                                                                                                                                                                                                                                                                  "system": "system1"
-                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                                "signal": null
                                                                                                                                                                                                                                                                               },
                                                                                                                                                                                                                                                                               "signal": null
                                                                                                                                                                                                                                                                             },
@@ -623,21 +619,24 @@
                                                                                                                                                                                                                                                                             "state": {
                                                                                                                                                                                                                                                                               "state": {
                                                                                                                                                                                                                                                                                 "state": {
-                                                                                                                                                                                                                                                                                  "status": "open",
-                                                                                                                                                                                                                                                                                  "entry_date": "2026-09-14",
-                                                                                                                                                                                                                                                                                  "entry_price": 51.29,
-                                                                                                                                                                                                                                                                                  "n_at_entry": 0.9754695507320713,
-                                                                                                                                                                                                                                                                                  "exit_date": null,
-                                                                                                                                                                                                                                                                                  "exit_price": null,
-                                                                                                                                                                                                                                                                                  "outcome": null
+                                                                                                                                                                                                                                                                                  "state": {
+                                                                                                                                                                                                                                                                                    "status": "open",
+                                                                                                                                                                                                                                                                                    "entry_date": "2026-09-14",
+                                                                                                                                                                                                                                                                                    "entry_price": 51.29,
+                                                                                                                                                                                                                                                                                    "n_at_entry": 0.9754695507320713,
+                                                                                                                                                                                                                                                                                    "exit_date": null,
+                                                                                                                                                                                                                                                                                    "exit_price": null,
+                                                                                                                                                                                                                                                                                    "outcome": null
+                                                                                                                                                                                                                                                                                  },
+                                                                                                                                                                                                                                                                                  "signal": {
+                                                                                                                                                                                                                                                                                    "resolution": null,
+                                                                                                                                                                                                                                                                                    "entry_fired": true,
+                                                                                                                                                                                                                                                                                    "filtered": false,
+                                                                                                                                                                                                                                                                                    "entry_price": 51.29,
+                                                                                                                                                                                                                                                                                    "system": "system2"
+                                                                                                                                                                                                                                                                                  }
                                                                                                                                                                                                                                                                                 },
-                                                                                                                                                                                                                                                                                "signal": {
-                                                                                                                                                                                                                                                                                  "resolution": null,
-                                                                                                                                                                                                                                                                                  "entry_fired": true,
-                                                                                                                                                                                                                                                                                  "filtered": false,
-                                                                                                                                                                                                                                                                                  "entry_price": 51.29,
-                                                                                                                                                                                                                                                                                  "system": "system2"
-                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                                "signal": null
                                                                                                                                                                                                                                                                               },
                                                                                                                                                                                                                                                                               "signal": null
                                                                                                                                                                                                                                                                             },

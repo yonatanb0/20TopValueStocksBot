@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "name": "Intuitive Surgical",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-08T22:46:07.900319+00:00",
+  "last_updated": "2026-12-10T01:55:05.854511+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -1501,8 +1501,41 @@
       },
       "dedupe_key": "e40940f80f7f2715",
       "timestamp": "2026-12-08T22:46:07.900319+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~411.65 (2 prior touches) and closed back above it (reaction confirmed). Stop ~397.79, target ~457.15 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 411.654995,
+        "zone_touches": 2,
+        "date": "2026-12-09",
+        "fires": true,
+        "stop_loss": 397.79,
+        "take_profit": 457.15,
+        "entry_reference_price": 412.63
+      },
+      "dedupe_key": "2ed96214abfcdbac",
+      "timestamp": "2026-12-10T01:55:05.854511+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-09",
+        "fires": false
+      },
+      "dedupe_key": "f298b030a2677e1e",
+      "timestamp": "2026-12-10T01:55:05.854511+00:00"
     }
   ],
-  "last_price": 423.14999,
-  "last_price_date": "2026-12-08"
+  "last_price": 412.63,
+  "last_price_date": "2026-12-09"
 }
