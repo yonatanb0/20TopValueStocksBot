@@ -2,7 +2,7 @@
   "ticker": "CIFR",
   "name": "Cipher Mining",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-11T04:58:26.767546+00:00",
+  "last_updated": "2026-12-12T04:43:32.002376+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1705,8 +1705,37 @@
       },
       "dedupe_key": "fc38be6973f7804e",
       "timestamp": "2026-12-11T04:58:26.767546+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (6.9%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 6.9,
+        "close": 6.62,
+        "low_52w": 4.89,
+        "high_52w": 30.14
+      },
+      "dedupe_key": "e13e6cf8a97b55d6",
+      "timestamp": "2026-12-12T04:43:32.002376+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-11",
+        "fires": false
+      },
+      "dedupe_key": "00183b9ce5defd62",
+      "timestamp": "2026-12-12T04:43:32.002376+00:00"
     }
   ],
-  "last_price": 7.38,
-  "last_price_date": "2026-12-10"
+  "last_price": 6.62,
+  "last_price_date": "2026-12-11"
 }

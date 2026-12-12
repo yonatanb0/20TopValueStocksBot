@@ -2,7 +2,7 @@
   "ticker": "PWR",
   "name": "Quanta Services",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-11T04:58:26.740131+00:00",
+  "last_updated": "2026-12-12T04:43:31.979158+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1740,8 +1740,23 @@
       },
       "dedupe_key": "e1f6cdcf8513187c",
       "timestamp": "2026-12-11T04:58:26.740131+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": false,
+      "description": "Price touched demand zone ~600.51 (3 prior touches) -- watch for a close back above to confirm.",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 600.5100066666668,
+        "zone_touches": 3,
+        "date": "2026-12-11",
+        "fires": false
+      },
+      "dedupe_key": "057366f638aba552",
+      "timestamp": "2026-12-12T04:43:31.979158+00:00"
     }
   ],
-  "last_price": 598.57001,
-  "last_price_date": "2026-12-10"
+  "last_price": 596.070007,
+  "last_price_date": "2026-12-11"
 }

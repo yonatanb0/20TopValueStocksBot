@@ -2,7 +2,7 @@
   "ticker": "BSX",
   "name": "Boston Scientific",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-11T04:58:26.748930+00:00",
+  "last_updated": "2026-12-12T04:43:31.987212+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -2817,8 +2817,71 @@
       },
       "dedupe_key": "e554227fb2ae33f7",
       "timestamp": "2026-12-11T04:58:26.748930+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~42.78 (4 prior touches) and closed back above it (reaction confirmed). Stop ~41.28, target ~52.0 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 42.7825,
+        "zone_touches": 4,
+        "date": "2026-12-11",
+        "fires": true,
+        "stop_loss": 41.28,
+        "take_profit": 52.0,
+        "entry_reference_price": 43.96
+      },
+      "dedupe_key": "880447499019acce",
+      "timestamp": "2026-12-12T04:43:31.987212+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator sell turn (value 0.015) -- watch closer, not a standalone trigger, invalidation level ~46.33.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "sell",
+        "value": 0.015,
+        "invalidation_level": 46.33,
+        "date": "2026-12-11",
+        "fires": false
+      },
+      "dedupe_key": "f2360323e9d31247",
+      "timestamp": "2026-12-12T04:43:31.987212+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (7.2%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 7.2,
+        "close": 43.96,
+        "low_52w": 39.57,
+        "high_52w": 100.9
+      },
+      "dedupe_key": "4bdd15881a4a6911",
+      "timestamp": "2026-12-12T04:43:31.987212+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-11",
+        "fires": false
+      },
+      "dedupe_key": "5f8a21ef5d7822fb",
+      "timestamp": "2026-12-12T04:43:31.987212+00:00"
     }
   ],
-  "last_price": 42.72,
-  "last_price_date": "2026-12-10"
+  "last_price": 43.96,
+  "last_price_date": "2026-12-11"
 }

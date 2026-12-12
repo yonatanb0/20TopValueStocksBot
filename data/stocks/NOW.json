@@ -2,7 +2,7 @@
   "ticker": "NOW",
   "name": "ServiceNow",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-11T04:58:26.779441+00:00",
+  "last_updated": "2026-12-12T04:43:32.011961+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -856,8 +856,37 @@
       },
       "dedupe_key": "3ed331cbcb19ce37",
       "timestamp": "2026-12-11T04:58:26.779441+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (0.1%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 0.1,
+        "close": 75.55,
+        "low_52w": 75.48,
+        "high_52w": 175.0
+      },
+      "dedupe_key": "11ecf3e0844165f8",
+      "timestamp": "2026-12-12T04:43:32.011961+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": true,
+      "description": "EXIT WATCH: Distribution volume detected. Uptrend trendline broken. Both confirmed -- thesis likely invalidated.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": true,
+        "trendline_break": true,
+        "date": "2026-12-11",
+        "fires": true
+      },
+      "dedupe_key": "70c61d7f2e9eae17",
+      "timestamp": "2026-12-12T04:43:32.011961+00:00"
     }
   ],
-  "last_price": 79.95,
-  "last_price_date": "2026-12-10"
+  "last_price": 75.55,
+  "last_price_date": "2026-12-11"
 }

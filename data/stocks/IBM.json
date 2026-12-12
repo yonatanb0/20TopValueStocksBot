@@ -2,7 +2,7 @@
   "ticker": "IBM",
   "name": "IBM",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-11T04:58:26.722767+00:00",
+  "last_updated": "2026-12-12T04:43:31.965138+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1546,8 +1546,41 @@
       },
       "dedupe_key": "07a5d5c96a88343c",
       "timestamp": "2026-12-11T04:58:26.722767+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "golden_cross",
+      "fires": true,
+      "description": "50/200 golden cross on 2026-12-11 with volume expansion (entry trigger confirmed). Stop ~212.65, target ~463.25 (3:1 reward:risk).",
+      "details": {
+        "type": "golden_cross",
+        "cross_date": "2026-12-11",
+        "cross_index": 259,
+        "volume_expansion": true,
+        "fires": true,
+        "stop_loss": 212.65,
+        "take_profit": 463.25,
+        "entry_reference_price": 275.29999
+      },
+      "dedupe_key": "40542fe4df22ff25",
+      "timestamp": "2026-12-12T04:43:31.965138+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Distribution volume detected. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": true,
+        "trendline_break": false,
+        "date": "2026-12-11",
+        "fires": false
+      },
+      "dedupe_key": "1f849a3bb5f5e60f",
+      "timestamp": "2026-12-12T04:43:31.965138+00:00"
     }
   ],
-  "last_price": 278.38,
-  "last_price_date": "2026-12-10"
+  "last_price": 275.29999,
+  "last_price_date": "2026-12-11"
 }
