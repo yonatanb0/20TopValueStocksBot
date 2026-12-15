@@ -2,7 +2,7 @@
   "ticker": "NVDA",
   "name": "NVIDIA",
   "sector": "semiconductors",
-  "last_updated": "2026-12-12T04:43:31.954289+00:00",
+  "last_updated": "2026-12-15T09:05:24.098277+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1875,8 +1875,38 @@
       },
       "dedupe_key": "76ee2bbfc7e9e160",
       "timestamp": "2026-12-12T04:43:31.954289+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (0.1%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 0.1,
+        "close": 123.62,
+        "low_52w": 123.54,
+        "high_52w": 243.37
+      },
+      "dedupe_key": "99aa04c4a50e70c1",
+      "timestamp": "2026-12-15T09:05:24.098277+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "guidance_rollover",
+      "fires": false,
+      "description": "EXIT WATCH -- headline suggests guidance rollover (cuts forecast): \"Nvidia faces custom chip competition as BofA cuts forecasts\"",
+      "details": {
+        "url": "https://finnhub.io/api/news?id=a177ee08f80fde5531373d9a3908b181d866813280df322831b10f341b1b6a17",
+        "headline": "Nvidia faces custom chip competition as BofA cuts forecasts",
+        "matched_keywords": [
+          "cuts forecast"
+        ],
+        "published": "2026-12-14T17:31:00+00:00"
+      },
+      "dedupe_key": "08885cdb9b82d61d",
+      "timestamp": "2026-12-15T09:05:24.098277+00:00"
     }
   ],
-  "last_price": 127.53,
-  "last_price_date": "2026-12-11"
+  "last_price": 123.62,
+  "last_price_date": "2026-12-14"
 }
