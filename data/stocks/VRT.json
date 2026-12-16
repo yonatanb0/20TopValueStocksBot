@@ -2,7 +2,7 @@
   "ticker": "VRT",
   "name": "Vertiv",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-16T05:22:57.788495+00:00",
+  "last_updated": "2026-12-16T20:33:05.446311+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1714,8 +1714,38 @@
       },
       "dedupe_key": "d3f1a55b63899f7c",
       "timestamp": "2026-12-16T05:22:57.788495+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (14.6%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 14.6,
+        "close": 181.82,
+        "low_52w": 147.82001,
+        "high_52w": 379.935
+      },
+      "dedupe_key": "07d87b4246d87ab8",
+      "timestamp": "2026-12-16T20:33:05.446311+00:00"
+    },
+    {
+      "category": "macro",
+      "type": "macro_sector_turning",
+      "fires": false,
+      "description": "Sector 'ai_data_center_infra' macro signal (power demand): \"Surging US power demand bolsters gas-to-nuclear strategy - Reuters\" -- confirm before treating the macro gate as open.",
+      "details": {
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjhBN1pKVHBIUzYyQWprWWpLcElvT0hhdTRtWk1xeHNDNDJxR2t1eXNBZkJpYXRJRXR1cVl3RUVZMmlJeW5wS0lHUFhsZVZlTEVRb252dHlKaklkOC1LeXJ6MGRmd3NWbnM1aWVXUFlTSEJrYjNtcUx5LUNEdmM0amtJdWNqUXJJTVVNdzlEVV9NZ1VLME45SVJ1MEZOU0I3aDFrTi1BcEdpaEwxTjNsS3czMjU3QQ?oc=5",
+        "title": "Surging US power demand bolsters gas-to-nuclear strategy - Reuters",
+        "matched": [
+          "power demand"
+        ],
+        "published": "2026-12-15T17:31:10+00:00"
+      },
+      "dedupe_key": "11ed1fad7bdafa86",
+      "timestamp": "2026-12-16T20:33:05.446311+00:00"
     }
   ],
-  "last_price": 168.22,
-  "last_price_date": "2026-12-15"
+  "last_price": 181.82,
+  "last_price_date": "2026-12-16"
 }

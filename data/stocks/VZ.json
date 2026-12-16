@@ -2,7 +2,7 @@
   "ticker": "VZ",
   "name": "Verizon",
   "sector": "telecom",
-  "last_updated": "2026-12-16T05:22:57.807214+00:00",
+  "last_updated": "2026-12-16T20:33:05.474941+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -1172,8 +1172,23 @@
       },
       "dedupe_key": "221488db4d0efb38",
       "timestamp": "2026-12-16T05:22:57.807214+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-16",
+        "fires": false
+      },
+      "dedupe_key": "bd896b281abfc615",
+      "timestamp": "2026-12-16T20:33:05.474941+00:00"
     }
   ],
-  "last_price": 47.8,
-  "last_price_date": "2026-12-15"
+  "last_price": 47.725,
+  "last_price_date": "2026-12-16"
 }

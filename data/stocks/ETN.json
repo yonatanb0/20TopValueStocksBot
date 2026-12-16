@@ -2,7 +2,7 @@
   "ticker": "ETN",
   "name": "Eaton",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-16T05:22:57.791524+00:00",
+  "last_updated": "2026-12-16T20:33:05.450861+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1545,8 +1545,38 @@
       },
       "dedupe_key": "a605cf3e8890dae5",
       "timestamp": "2026-12-16T05:22:57.791524+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (7.5%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 7.5,
+        "close": 314.65,
+        "low_52w": 301.42999,
+        "high_52w": 478.0
+      },
+      "dedupe_key": "51af119ba0280d18",
+      "timestamp": "2026-12-16T20:33:05.450861+00:00"
+    },
+    {
+      "category": "macro",
+      "type": "macro_sector_turning",
+      "fires": false,
+      "description": "Sector 'ai_data_center_infra' macro signal (power demand): \"Surging US power demand bolsters gas-to-nuclear strategy - Reuters\" -- confirm before treating the macro gate as open.",
+      "details": {
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjhBN1pKVHBIUzYyQWprWWpLcElvT0hhdTRtWk1xeHNDNDJxR2t1eXNBZkJpYXRJRXR1cVl3RUVZMmlJeW5wS0lHUFhsZVZlTEVRb252dHlKaklkOC1LeXJ6MGRmd3NWbnM1aWVXUFlTSEJrYjNtcUx5LUNEdmM0amtJdWNqUXJJTVVNdzlEVV9NZ1VLME45SVJ1MEZOU0I3aDFrTi1BcEdpaEwxTjNsS3czMjU3QQ?oc=5",
+        "title": "Surging US power demand bolsters gas-to-nuclear strategy - Reuters",
+        "matched": [
+          "power demand"
+        ],
+        "published": "2026-12-15T17:31:10+00:00"
+      },
+      "dedupe_key": "f31c2ca9d99f9a8e",
+      "timestamp": "2026-12-16T20:33:05.450861+00:00"
     }
   ],
-  "last_price": 306.34,
-  "last_price_date": "2026-12-15"
+  "last_price": 314.65,
+  "last_price_date": "2026-12-16"
 }

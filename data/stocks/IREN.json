@@ -2,7 +2,7 @@
   "ticker": "IREN",
   "name": "IREN Limited",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-16T05:22:57.809785+00:00",
+  "last_updated": "2026-12-16T20:33:05.481618+00:00",
   "signal_log": [
     {
       "category": "macro",
@@ -1499,8 +1499,38 @@
       },
       "dedupe_key": "5e377ffe871b971a",
       "timestamp": "2026-12-16T05:22:57.809785+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (2.2%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 2.2,
+        "close": 12.395,
+        "low_52w": 11.07,
+        "high_52w": 70.707
+      },
+      "dedupe_key": "2702c0b898e0b47f",
+      "timestamp": "2026-12-16T20:33:05.481618+00:00"
+    },
+    {
+      "category": "macro",
+      "type": "macro_sector_turning",
+      "fires": false,
+      "description": "Sector 'ai_data_center_infra' macro signal (power demand): \"Surging US power demand bolsters gas-to-nuclear strategy - Reuters\" -- confirm before treating the macro gate as open.",
+      "details": {
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjhBN1pKVHBIUzYyQWprWWpLcElvT0hhdTRtWk1xeHNDNDJxR2t1eXNBZkJpYXRJRXR1cVl3RUVZMmlJeW5wS0lHUFhsZVZlTEVRb252dHlKaklkOC1LeXJ6MGRmd3NWbnM1aWVXUFlTSEJrYjNtcUx5LUNEdmM0amtJdWNqUXJJTVVNdzlEVV9NZ1VLME45SVJ1MEZOU0I3aDFrTi1BcEdpaEwxTjNsS3czMjU3QQ?oc=5",
+        "title": "Surging US power demand bolsters gas-to-nuclear strategy - Reuters",
+        "matched": [
+          "power demand"
+        ],
+        "published": "2026-12-15T17:31:10+00:00"
+      },
+      "dedupe_key": "1d5e10f98fc548d9",
+      "timestamp": "2026-12-16T20:33:05.481618+00:00"
     }
   ],
-  "last_price": 11.84,
-  "last_price_date": "2026-12-15"
+  "last_price": 12.395,
+  "last_price_date": "2026-12-16"
 }
