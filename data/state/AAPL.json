@@ -1,33 +1,33 @@
 {
   "ticker": "AAPL",
-  "last_updated": "2026-12-17T01:37:05.720025+00:00",
+  "last_updated": "2026-12-17T17:27:01.755614+00:00",
   "has_thesis": true,
   "position": null,
   "price_vs_plan": {
-    "current_price": 326.57001,
+    "current_price": 329.29,
     "entry_price": null,
     "stop_price": 276.79,
     "target_price": 395.6,
     "pct_from_entry": null,
-    "pct_from_stop": 17.98,
-    "pct_from_target": -17.45,
-    "atr_units_from_stop": 6.9
+    "pct_from_stop": 18.97,
+    "pct_from_target": -16.76,
+    "atr_units_from_stop": 7.5
   },
   "trend": {
-    "sma20": 346.66,
-    "sma20_slope_5d_pct": -1.48,
+    "sma20": 345.5,
+    "sma20_slope_5d_pct": -1.62,
     "price_vs_sma20": "below",
-    "sma50": 345.7,
-    "sma50_slope_5d_pct": 0.02,
+    "sma50": 345.56,
+    "sma50_slope_5d_pct": -0.07,
     "price_vs_sma50": "below",
-    "sma200": 309.93,
+    "sma200": 310.26,
     "sma200_slope_5d_pct": 0.53,
     "price_vs_sma200": "above"
   },
   "volatility": {
-    "atr14": 7.21,
-    "atr14_pct_of_price": 2.21,
-    "realized_vol_20d_annualized_pct": 20.19
+    "atr14": 7.0,
+    "atr14_pct_of_price": 2.13,
+    "realized_vol_20d_annualized_pct": 20.56
   },
   "range": {
     "high_20d": 359.5,
@@ -36,15 +36,15 @@
     "low_60d": 323.2
   },
   "momentum": {
-    "rsi14": 32.41
+    "rsi14": 35.89
   },
   "volume": {
-    "up_down_volume_ratio_20d": 0.59
+    "up_down_volume_ratio_20d": 0.53
   },
   "consolidation": {
     "range_width_pct": 11.23,
-    "distance_from_high_pct": -9.16,
-    "distance_from_low_pct": 1.04
+    "distance_from_high_pct": -8.4,
+    "distance_from_low_pct": 1.88
   },
   "catalysts_and_review": {
     "next_earnings_date_approx": "2026-07-30, after market close (Q3 FY26 -- Tim Cook's last as CEO)",
@@ -55,7 +55,7 @@
   "fundamentals": {
     "forward_pe": 35.75579,
     "ev_ebitda_ttm": 27.8489,
-    "implied_forward_eps": 9.1333,
+    "implied_forward_eps": 9.2094,
     "estimate_revision_direction": "insufficient_history",
     "estimate_revision_pct": null,
     "estimate_baseline_date": "2026-11-17",
@@ -63,7 +63,7 @@
   },
   "turtle": {
     "gate_open": false,
-    "n": 7.336,
+    "n": 7.186,
     "system1": {
       "state": {
         "state": {
@@ -103,21 +103,24 @@
                                                                             "state": {
                                                                               "state": {
                                                                                 "state": {
-                                                                                  "status": "open",
-                                                                                  "entry_date": "2026-11-12",
-                                                                                  "entry_price": 355.98,
-                                                                                  "n_at_entry": 8.05604617838171,
-                                                                                  "exit_date": null,
-                                                                                  "exit_price": null,
-                                                                                  "outcome": null
+                                                                                  "state": {
+                                                                                    "status": "open",
+                                                                                    "entry_date": "2026-11-12",
+                                                                                    "entry_price": 355.98,
+                                                                                    "n_at_entry": 8.05604617838171,
+                                                                                    "exit_date": null,
+                                                                                    "exit_price": null,
+                                                                                    "outcome": null
+                                                                                  },
+                                                                                  "signal": {
+                                                                                    "resolution": null,
+                                                                                    "entry_fired": true,
+                                                                                    "filtered": false,
+                                                                                    "entry_price": 355.98,
+                                                                                    "system": "system1"
+                                                                                  }
                                                                                 },
-                                                                                "signal": {
-                                                                                  "resolution": null,
-                                                                                  "entry_fired": true,
-                                                                                  "filtered": false,
-                                                                                  "entry_price": 355.98,
-                                                                                  "system": "system1"
-                                                                                }
+                                                                                "signal": null
                                                                               },
                                                                               "signal": null
                                                                             },
@@ -232,21 +235,24 @@
                                                                             "state": {
                                                                               "state": {
                                                                                 "state": {
-                                                                                  "status": "open",
-                                                                                  "entry_date": "2026-11-12",
-                                                                                  "entry_price": 355.98,
-                                                                                  "n_at_entry": 8.05604617838171,
-                                                                                  "exit_date": null,
-                                                                                  "exit_price": null,
-                                                                                  "outcome": null
+                                                                                  "state": {
+                                                                                    "status": "open",
+                                                                                    "entry_date": "2026-11-12",
+                                                                                    "entry_price": 355.98,
+                                                                                    "n_at_entry": 8.05604617838171,
+                                                                                    "exit_date": null,
+                                                                                    "exit_price": null,
+                                                                                    "outcome": null
+                                                                                  },
+                                                                                  "signal": {
+                                                                                    "resolution": null,
+                                                                                    "entry_fired": true,
+                                                                                    "filtered": false,
+                                                                                    "entry_price": 355.98,
+                                                                                    "system": "system2"
+                                                                                  }
                                                                                 },
-                                                                                "signal": {
-                                                                                  "resolution": null,
-                                                                                  "entry_fired": true,
-                                                                                  "filtered": false,
-                                                                                  "entry_price": 355.98,
-                                                                                  "system": "system2"
-                                                                                }
+                                                                                "signal": null
                                                                               },
                                                                               "signal": null
                                                                             },

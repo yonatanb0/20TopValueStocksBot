@@ -2,7 +2,7 @@
   "ticker": "VRT",
   "name": "Vertiv",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-17T01:36:56.712452+00:00",
+  "last_updated": "2026-12-17T17:26:52.687186+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1744,8 +1744,22 @@
       },
       "dedupe_key": "11ed1fad7bdafa86",
       "timestamp": "2026-12-16T20:33:05.446311+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (18.8%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 18.8,
+        "close": 191.38,
+        "low_52w": 147.82001,
+        "high_52w": 379.935
+      },
+      "dedupe_key": "d8d5b4d5c45703ba",
+      "timestamp": "2026-12-17T17:26:52.687186+00:00"
     }
   ],
-  "last_price": 181.13,
-  "last_price_date": "2026-12-16"
+  "last_price": 191.38,
+  "last_price_date": "2026-12-17"
 }

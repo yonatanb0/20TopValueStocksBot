@@ -2,7 +2,7 @@
   "ticker": "CIFR",
   "name": "Cipher Mining",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-17T01:36:56.736058+00:00",
+  "last_updated": "2026-12-17T17:26:52.716980+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1837,8 +1837,38 @@
       },
       "dedupe_key": "e8ad57983272d6e4",
       "timestamp": "2026-12-16T20:33:05.486043+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator sell turn (value 1.104) -- watch closer, not a standalone trigger, invalidation level ~9.28.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "sell",
+        "value": 1.104,
+        "invalidation_level": 9.28,
+        "date": "2026-12-17",
+        "fires": false
+      },
+      "dedupe_key": "e8aa7a56b78bec30",
+      "timestamp": "2026-12-17T17:26:52.716980+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (10.2%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 10.2,
+        "close": 7.465,
+        "low_52w": 4.89,
+        "high_52w": 30.14
+      },
+      "dedupe_key": "ecd00b16434ac001",
+      "timestamp": "2026-12-17T17:26:52.716980+00:00"
     }
   ],
-  "last_price": 6.59,
-  "last_price_date": "2026-12-16"
+  "last_price": 7.465,
+  "last_price_date": "2026-12-17"
 }

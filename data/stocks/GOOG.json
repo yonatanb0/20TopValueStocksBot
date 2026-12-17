@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "name": "Alphabet",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-17T01:36:56.692862+00:00",
+  "last_updated": "2026-12-17T17:26:52.664395+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1755,8 +1755,38 @@
       },
       "dedupe_key": "8c41b60d61da7ba2",
       "timestamp": "2026-12-16T20:33:05.415919+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator sell turn (value 0.476) -- watch closer, not a standalone trigger, invalidation level ~283.24.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "sell",
+        "value": 0.476,
+        "invalidation_level": 283.24,
+        "date": "2026-12-17",
+        "fires": false
+      },
+      "dedupe_key": "89841b4ad82c0bc8",
+      "timestamp": "2026-12-17T17:26:52.664395+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (12.1%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 12.1,
+        "close": 273.755,
+        "low_52w": 255.825,
+        "high_52w": 404.47
+      },
+      "dedupe_key": "a00c31d1c9c4374f",
+      "timestamp": "2026-12-17T17:26:52.664395+00:00"
     }
   ],
-  "last_price": 261.95999,
-  "last_price_date": "2026-12-16"
+  "last_price": 273.755,
+  "last_price_date": "2026-12-17"
 }

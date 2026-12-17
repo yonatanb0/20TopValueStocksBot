@@ -2,7 +2,7 @@
   "ticker": "MU",
   "name": "Micron Technology",
   "sector": "semiconductors",
-  "last_updated": "2026-12-17T01:36:56.741330+00:00",
+  "last_updated": "2026-12-17T17:26:52.723153+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -815,8 +815,24 @@
       },
       "dedupe_key": "f1ad037c57bd1b87",
       "timestamp": "2026-12-16T05:22:57.817737+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (811.11) on 2026-12-17 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-17",
+        "range_high": 811.10999,
+        "close": 838.105,
+        "volume_multiple": 0.014099618546842012,
+        "fires": false
+      },
+      "dedupe_key": "2c2e18203c5bc1d9",
+      "timestamp": "2026-12-17T17:26:52.723153+00:00"
     }
   ],
-  "last_price": 801.78998,
-  "last_price_date": "2026-12-16"
+  "last_price": 838.105,
+  "last_price_date": "2026-12-17"
 }

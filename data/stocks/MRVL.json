@@ -2,7 +2,7 @@
   "ticker": "MRVL",
   "name": "Marvell Technology",
   "sector": "semiconductors",
-  "last_updated": "2026-12-17T01:36:56.738988+00:00",
+  "last_updated": "2026-12-17T17:26:52.720320+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -927,8 +927,24 @@
       },
       "dedupe_key": "1b2f1e52e7ca8b5f",
       "timestamp": "2026-12-16T05:22:57.815429+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (165.76) on 2026-12-17 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-17",
+        "range_high": 165.75999,
+        "close": 172.985,
+        "volume_multiple": 0.019198430935945445,
+        "fires": false
+      },
+      "dedupe_key": "ce1bfd167045a32a",
+      "timestamp": "2026-12-17T17:26:52.720320+00:00"
     }
   ],
-  "last_price": 159.14999,
-  "last_price_date": "2026-12-16"
+  "last_price": 172.985,
+  "last_price_date": "2026-12-17"
 }
