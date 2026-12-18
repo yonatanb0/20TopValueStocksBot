@@ -2,7 +2,7 @@
   "ticker": "VZ",
   "name": "Verizon",
   "sector": "telecom",
-  "last_updated": "2026-12-18T00:59:30.826120+00:00",
+  "last_updated": "2026-12-18T17:03:36.403537+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -1202,8 +1202,26 @@
       },
       "dedupe_key": "25f7f60085b151cb",
       "timestamp": "2026-12-17T17:26:52.709275+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~48.97 (2 prior touches) and closed back above it (reaction confirmed). Stop ~47.91, target ~54.25 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 48.97,
+        "zone_touches": 2,
+        "date": "2026-12-18",
+        "fires": true,
+        "stop_loss": 47.91,
+        "take_profit": 54.25,
+        "entry_reference_price": 49.495
+      },
+      "dedupe_key": "c2e1bea42d930ba6",
+      "timestamp": "2026-12-18T17:03:36.403537+00:00"
     }
   ],
-  "last_price": 48.47,
-  "last_price_date": "2026-12-17"
+  "last_price": 49.495,
+  "last_price_date": "2026-12-18"
 }

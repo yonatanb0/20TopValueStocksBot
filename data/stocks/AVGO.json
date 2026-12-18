@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "name": "Broadcom",
   "sector": "semiconductors",
-  "last_updated": "2026-12-18T00:59:30.848440+00:00",
+  "last_updated": "2026-12-18T17:03:36.421534+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -2092,8 +2092,24 @@
       },
       "dedupe_key": "17792b9540228487",
       "timestamp": "2026-12-17T17:26:52.732126+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (389.64) on 2026-12-18 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-18",
+        "range_high": 389.64001,
+        "close": 393.03,
+        "volume_multiple": 0.017228177485224205,
+        "fires": false
+      },
+      "dedupe_key": "05586d41d6e4750b",
+      "timestamp": "2026-12-18T17:03:36.421534+00:00"
     }
   ],
-  "last_price": 389.049988,
-  "last_price_date": "2026-12-17"
+  "last_price": 393.03,
+  "last_price_date": "2026-12-18"
 }
