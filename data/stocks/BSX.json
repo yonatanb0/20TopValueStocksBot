@@ -2,7 +2,7 @@
   "ticker": "BSX",
   "name": "Boston Scientific",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-18T21:11:18.057137+00:00",
+  "last_updated": "2026-12-19T00:32:28.787697+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -2986,8 +2986,23 @@
       },
       "dedupe_key": "e04b43450c5f37c9",
       "timestamp": "2026-12-18T17:03:36.395626+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Distribution volume detected. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": true,
+        "trendline_break": false,
+        "date": "2026-12-18",
+        "fires": false
+      },
+      "dedupe_key": "ffb3282bc521c858",
+      "timestamp": "2026-12-19T00:32:28.787697+00:00"
     }
   ],
-  "last_price": 45.03,
+  "last_price": 45.0099983,
   "last_price_date": "2026-12-18"
 }
