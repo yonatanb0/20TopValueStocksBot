@@ -2,7 +2,7 @@
   "ticker": "CIFR",
   "name": "Cipher Mining",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-22T02:23:37.237157+00:00",
+  "last_updated": "2026-12-22T18:28:56.364946+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1910,8 +1910,22 @@
       },
       "dedupe_key": "4b8868f47e09512d",
       "timestamp": "2026-12-21T20:33:30.499527+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (6.7%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 6.7,
+        "close": 6.58,
+        "low_52w": 4.89,
+        "high_52w": 30.14
+      },
+      "dedupe_key": "c0106d2125aa90c1",
+      "timestamp": "2026-12-22T18:28:56.364946+00:00"
     }
   ],
-  "last_price": 7.35,
-  "last_price_date": "2026-12-21"
+  "last_price": 6.58,
+  "last_price_date": "2026-12-22"
 }

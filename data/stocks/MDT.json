@@ -2,7 +2,7 @@
   "ticker": "MDT",
   "name": "Medtronic",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-22T02:23:37.218054+00:00",
+  "last_updated": "2026-12-22T18:28:56.350149+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1148,8 +1148,26 @@
       },
       "dedupe_key": "5e48a29efe449140",
       "timestamp": "2026-12-21T20:33:30.478706+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~92.53 (2 prior touches) and closed back above it (reaction confirmed). Stop ~90.31, target ~102.49 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 92.5250015,
+        "zone_touches": 2,
+        "date": "2026-12-22",
+        "fires": true,
+        "stop_loss": 90.31,
+        "take_profit": 102.49,
+        "entry_reference_price": 93.355
+      },
+      "dedupe_key": "474642b56fd4a67c",
+      "timestamp": "2026-12-22T18:28:56.350149+00:00"
     }
   ],
-  "last_price": 92.7,
-  "last_price_date": "2026-12-21"
+  "last_price": 93.355,
+  "last_price_date": "2026-12-22"
 }
