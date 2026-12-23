@@ -2,7 +2,7 @@
   "ticker": "BSX",
   "name": "Boston Scientific",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-23T18:23:19.825183+00:00",
+  "last_updated": "2026-12-23T23:29:40.081592+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -3043,8 +3043,24 @@
       },
       "dedupe_key": "3d84fb8654537344",
       "timestamp": "2026-12-23T18:23:19.825183+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (46.50) on 2026-12-23 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-23",
+        "range_high": 46.5,
+        "close": 46.53,
+        "volume_multiple": 0.528166137701219,
+        "fires": false
+      },
+      "dedupe_key": "91fa945dda794af8",
+      "timestamp": "2026-12-23T23:29:40.081592+00:00"
     }
   ],
-  "last_price": 46.38,
+  "last_price": 46.53,
   "last_price_date": "2026-12-23"
 }
