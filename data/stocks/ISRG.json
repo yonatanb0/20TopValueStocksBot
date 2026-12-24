@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "name": "Intuitive Surgical",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-23T23:29:40.084924+00:00",
+  "last_updated": "2026-12-24T18:02:35.893092+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -1759,8 +1759,24 @@
       },
       "dedupe_key": "84573745bac618cf",
       "timestamp": "2026-12-23T18:23:19.829130+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (436.84) on 2026-12-24 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-24",
+        "range_high": 436.84,
+        "close": 438.45,
+        "volume_multiple": 0.013551012637140342,
+        "fires": false
+      },
+      "dedupe_key": "d13672e8f1ea8fe5",
+      "timestamp": "2026-12-24T18:02:35.893092+00:00"
     }
   ],
-  "last_price": 436.0,
-  "last_price_date": "2026-12-23"
+  "last_price": 438.45,
+  "last_price_date": "2026-12-24"
 }

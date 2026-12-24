@@ -2,7 +2,7 @@
   "ticker": "VZ",
   "name": "Verizon",
   "sector": "telecom",
-  "last_updated": "2026-12-23T23:29:40.087435+00:00",
+  "last_updated": "2026-12-24T18:02:35.897286+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -1320,8 +1320,24 @@
       },
       "dedupe_key": "ea100fc2ccbcc234",
       "timestamp": "2026-12-23T18:23:19.832067+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (51.05) on 2026-12-24 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-24",
+        "range_high": 51.049999,
+        "close": 51.31,
+        "volume_multiple": 0.016246902453503718,
+        "fires": false
+      },
+      "dedupe_key": "ab902114c77f4759",
+      "timestamp": "2026-12-24T18:02:35.897286+00:00"
     }
   ],
-  "last_price": 50.86,
-  "last_price_date": "2026-12-23"
+  "last_price": 51.31,
+  "last_price_date": "2026-12-24"
 }
