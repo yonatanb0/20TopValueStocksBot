@@ -1,10 +1,10 @@
 {
   "ticker": "BSX",
-  "last_updated": "2026-12-25T22:59:05.835547+00:00",
+  "last_updated": "2026-12-28T21:48:31.592756+00:00",
   "has_thesis": false,
   "position": null,
   "price_vs_plan": {
-    "current_price": 47.049999,
+    "current_price": 47.029999,
     "entry_price": null,
     "stop_price": null,
     "target_price": null,
@@ -14,37 +14,37 @@
     "atr_units_from_stop": null
   },
   "trend": {
-    "sma20": 44.91,
-    "sma20_slope_5d_pct": 1.52,
+    "sma20": 45.0,
+    "sma20_slope_5d_pct": 1.49,
     "price_vs_sma20": "above",
-    "sma50": 44.43,
+    "sma50": 44.49,
     "sma50_slope_5d_pct": 0.68,
     "price_vs_sma50": "above",
-    "sma200": 49.7,
-    "sma200_slope_5d_pct": -1.25,
+    "sma200": 49.59,
+    "sma200_slope_5d_pct": -1.19,
     "price_vs_sma200": "below"
   },
   "volatility": {
-    "atr14": 1.33,
-    "atr14_pct_of_price": 2.82,
-    "realized_vol_20d_annualized_pct": 22.76
+    "atr14": 1.27,
+    "atr14_pct_of_price": 2.71,
+    "realized_vol_20d_annualized_pct": 22.78
   },
   "range": {
-    "high_20d": 47.14,
+    "high_20d": 47.21,
     "low_20d": 42.56,
-    "high_60d": 47.14,
+    "high_60d": 47.21,
     "low_60d": 39.57
   },
   "momentum": {
-    "rsi14": 63.62
+    "rsi14": 63.46
   },
   "volume": {
-    "up_down_volume_ratio_20d": 0.76
+    "up_down_volume_ratio_20d": 0.82
   },
   "consolidation": {
-    "range_width_pct": 10.76,
-    "distance_from_high_pct": -0.19,
-    "distance_from_low_pct": 10.55
+    "range_width_pct": 10.93,
+    "distance_from_high_pct": -0.38,
+    "distance_from_low_pct": 10.5
   },
   "catalysts_and_review": {
     "next_earnings_date_approx": null,
@@ -54,8 +54,8 @@
   },
   "fundamentals": {
     "forward_pe": 14.860131577700644,
-    "ev_ebitda_ttm": 16.2149,
-    "implied_forward_eps": 3.1662,
+    "ev_ebitda_ttm": 16.37,
+    "implied_forward_eps": 3.1648,
     "estimate_revision_direction": "insufficient_history",
     "estimate_revision_pct": null,
     "estimate_baseline_date": "2026-11-18",
@@ -63,54 +63,50 @@
   },
   "turtle": {
     "gate_open": true,
-    "n": 1.383,
+    "n": 1.343,
     "system1": {
       "state": {
-        "status": "open",
-        "entry_date": "2026-12-24",
-        "entry_price": 47.049999,
-        "n_at_entry": 1.3826478684604813,
-        "exit_date": null,
-        "exit_price": null,
-        "outcome": null
+        "state": {
+          "status": "open",
+          "entry_date": "2026-12-24",
+          "entry_price": 47.049999,
+          "n_at_entry": 1.3826478684604813,
+          "exit_date": null,
+          "exit_price": null,
+          "outcome": null
+        },
+        "signal": {
+          "resolution": null,
+          "entry_fired": true,
+          "filtered": false,
+          "entry_price": 47.049999,
+          "system": "system1"
+        }
       },
-      "signal": {
-        "resolution": null,
-        "entry_fired": true,
-        "filtered": false,
-        "entry_price": 47.049999,
-        "system": "system1"
-      }
+      "signal": null
     },
     "system2": {
       "state": {
-        "status": "open",
-        "entry_date": "2026-12-24",
-        "entry_price": 47.049999,
-        "n_at_entry": 1.3826478684604813,
-        "exit_date": null,
-        "exit_price": null,
-        "outcome": null
+        "state": {
+          "status": "open",
+          "entry_date": "2026-12-24",
+          "entry_price": 47.049999,
+          "n_at_entry": 1.3826478684604813,
+          "exit_date": null,
+          "exit_price": null,
+          "outcome": null
+        },
+        "signal": {
+          "resolution": null,
+          "entry_fired": true,
+          "filtered": false,
+          "entry_price": 47.049999,
+          "system": "system2"
+        }
       },
-      "signal": {
-        "resolution": null,
-        "entry_fired": true,
-        "filtered": false,
-        "entry_price": 47.049999,
-        "system": "system2"
-      }
+      "signal": null
     },
-    "position_plan": {
-      "unit_prices": [
-        47.05,
-        47.74,
-        48.43,
-        49.12
-      ],
-      "units_reached": 1,
-      "stop_price": 44.28,
-      "n_at_entry": 1.383
-    },
+    "position_plan": null,
     "unit_size": null
   },
   "last_verdict": null

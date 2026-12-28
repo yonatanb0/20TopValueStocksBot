@@ -2,7 +2,7 @@
   "ticker": "AAPL",
   "name": "Apple",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-25T22:58:57.972021+00:00",
+  "last_updated": "2026-12-28T21:48:22.979573+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1069,8 +1069,42 @@
       },
       "dedupe_key": "9d9a596e82485596",
       "timestamp": "2026-12-24T18:02:35.855700+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~340.99 (3 prior touches) and closed back above it (reaction confirmed). Stop ~334.46, target ~371.7 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 340.99333666666666,
+        "zone_touches": 3,
+        "date": "2026-12-28",
+        "fires": true,
+        "stop_loss": 334.46,
+        "take_profit": 371.7,
+        "entry_reference_price": 343.76999
+      },
+      "dedupe_key": "ee94e2852da535ee",
+      "timestamp": "2026-12-28T21:48:22.979573+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator buy turn (value -0.898) -- watch closer, not a standalone trigger, invalidation level ~336.08.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "buy",
+        "value": -0.898,
+        "invalidation_level": 336.08,
+        "date": "2026-12-28",
+        "fires": false
+      },
+      "dedupe_key": "6db321c15844a85e",
+      "timestamp": "2026-12-28T21:48:22.979573+00:00"
     }
   ],
-  "last_price": 345.67001,
-  "last_price_date": "2026-12-24"
+  "last_price": 343.76999,
+  "last_price_date": "2026-12-28"
 }
