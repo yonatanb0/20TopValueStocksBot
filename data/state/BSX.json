@@ -1,10 +1,10 @@
 {
   "ticker": "BSX",
-  "last_updated": "2026-12-28T21:48:31.592756+00:00",
+  "last_updated": "2026-12-29T19:21:55.214334+00:00",
   "has_thesis": false,
   "position": null,
   "price_vs_plan": {
-    "current_price": 47.029999,
+    "current_price": 46.535,
     "entry_price": null,
     "stop_price": null,
     "target_price": null,
@@ -14,20 +14,20 @@
     "atr_units_from_stop": null
   },
   "trend": {
-    "sma20": 45.0,
-    "sma20_slope_5d_pct": 1.49,
+    "sma20": 45.09,
+    "sma20_slope_5d_pct": 1.28,
     "price_vs_sma20": "above",
-    "sma50": 44.49,
-    "sma50_slope_5d_pct": 0.68,
+    "sma50": 44.53,
+    "sma50_slope_5d_pct": 0.65,
     "price_vs_sma50": "above",
-    "sma200": 49.59,
-    "sma200_slope_5d_pct": -1.19,
+    "sma200": 49.48,
+    "sma200_slope_5d_pct": -1.16,
     "price_vs_sma200": "below"
   },
   "volatility": {
-    "atr14": 1.27,
-    "atr14_pct_of_price": 2.71,
-    "realized_vol_20d_annualized_pct": 22.78
+    "atr14": 1.24,
+    "atr14_pct_of_price": 2.66,
+    "realized_vol_20d_annualized_pct": 22.83
   },
   "range": {
     "high_20d": 47.21,
@@ -36,15 +36,15 @@
     "low_60d": 39.57
   },
   "momentum": {
-    "rsi14": 63.46
+    "rsi14": 59.44
   },
   "volume": {
-    "up_down_volume_ratio_20d": 0.82
+    "up_down_volume_ratio_20d": 0.96
   },
   "consolidation": {
     "range_width_pct": 10.93,
-    "distance_from_high_pct": -0.38,
-    "distance_from_low_pct": 10.5
+    "distance_from_high_pct": -1.43,
+    "distance_from_low_pct": 9.34
   },
   "catalysts_and_review": {
     "next_earnings_date_approx": null,
@@ -53,9 +53,9 @@
     "days_since_review_due": null
   },
   "fundamentals": {
-    "forward_pe": 14.860131577700644,
+    "forward_pe": 14.856973207545979,
     "ev_ebitda_ttm": 16.37,
-    "implied_forward_eps": 3.1648,
+    "implied_forward_eps": 3.1322,
     "estimate_revision_direction": "insufficient_history",
     "estimate_revision_pct": null,
     "estimate_baseline_date": "2026-11-18",
@@ -63,46 +63,52 @@
   },
   "turtle": {
     "gate_open": true,
-    "n": 1.343,
+    "n": 1.315,
     "system1": {
       "state": {
         "state": {
-          "status": "open",
-          "entry_date": "2026-12-24",
-          "entry_price": 47.049999,
-          "n_at_entry": 1.3826478684604813,
-          "exit_date": null,
-          "exit_price": null,
-          "outcome": null
+          "state": {
+            "status": "open",
+            "entry_date": "2026-12-24",
+            "entry_price": 47.049999,
+            "n_at_entry": 1.3826478684604813,
+            "exit_date": null,
+            "exit_price": null,
+            "outcome": null
+          },
+          "signal": {
+            "resolution": null,
+            "entry_fired": true,
+            "filtered": false,
+            "entry_price": 47.049999,
+            "system": "system1"
+          }
         },
-        "signal": {
-          "resolution": null,
-          "entry_fired": true,
-          "filtered": false,
-          "entry_price": 47.049999,
-          "system": "system1"
-        }
+        "signal": null
       },
       "signal": null
     },
     "system2": {
       "state": {
         "state": {
-          "status": "open",
-          "entry_date": "2026-12-24",
-          "entry_price": 47.049999,
-          "n_at_entry": 1.3826478684604813,
-          "exit_date": null,
-          "exit_price": null,
-          "outcome": null
+          "state": {
+            "status": "open",
+            "entry_date": "2026-12-24",
+            "entry_price": 47.049999,
+            "n_at_entry": 1.3826478684604813,
+            "exit_date": null,
+            "exit_price": null,
+            "outcome": null
+          },
+          "signal": {
+            "resolution": null,
+            "entry_fired": true,
+            "filtered": false,
+            "entry_price": 47.049999,
+            "system": "system2"
+          }
         },
-        "signal": {
-          "resolution": null,
-          "entry_fired": true,
-          "filtered": false,
-          "entry_price": 47.049999,
-          "system": "system2"
-        }
+        "signal": null
       },
       "signal": null
     },

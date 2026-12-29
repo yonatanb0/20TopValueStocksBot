@@ -2,7 +2,7 @@
   "ticker": "NOW",
   "name": "ServiceNow",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-28T21:48:23.028846+00:00",
+  "last_updated": "2026-12-29T19:21:45.777305+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1025,8 +1025,22 @@
       },
       "dedupe_key": "e98158a6f27b755f",
       "timestamp": "2026-12-28T21:48:23.028846+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (6.7%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 6.7,
+        "close": 79.92,
+        "low_52w": 74.24,
+        "high_52w": 159.5
+      },
+      "dedupe_key": "65250dadc60f9ad3",
+      "timestamp": "2026-12-29T19:21:45.777305+00:00"
     }
   ],
-  "last_price": 79.6,
-  "last_price_date": "2026-12-28"
+  "last_price": 79.92,
+  "last_price_date": "2026-12-29"
 }

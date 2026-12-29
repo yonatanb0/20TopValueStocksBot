@@ -2,7 +2,7 @@
   "ticker": "BSX",
   "name": "Boston Scientific",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-28T21:48:23.001613+00:00",
+  "last_updated": "2026-12-29T19:21:45.752219+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -3103,8 +3103,22 @@
       },
       "dedupe_key": "190a7409e5b8b58a",
       "timestamp": "2026-12-28T21:48:23.001613+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (11.4%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 11.4,
+        "close": 46.535,
+        "low_52w": 39.57,
+        "high_52w": 100.9
+      },
+      "dedupe_key": "8cdde33d78251279",
+      "timestamp": "2026-12-29T19:21:45.752219+00:00"
     }
   ],
-  "last_price": 47.029999,
-  "last_price_date": "2026-12-28"
+  "last_price": 46.535,
+  "last_price_date": "2026-12-29"
 }
