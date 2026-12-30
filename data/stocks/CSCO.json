@@ -2,7 +2,7 @@
   "ticker": "CSCO",
   "name": "Cisco",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-30T00:50:19.389067+00:00",
+  "last_updated": "2026-12-30T18:51:47.154114+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1673,8 +1673,24 @@
       },
       "dedupe_key": "a046066325961690",
       "timestamp": "2026-12-29T19:21:45.726259+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "range_breakout",
+      "fires": false,
+      "description": "Closed above 20-day range high (135.28) on 2026-12-30 but volume didn't confirm.",
+      "details": {
+        "type": "range_breakout",
+        "date": "2026-12-30",
+        "range_high": 135.28,
+        "close": 137.5,
+        "volume_multiple": 0.01937811860440885,
+        "fires": false
+      },
+      "dedupe_key": "a1e6bcf78191bf52",
+      "timestamp": "2026-12-30T18:51:47.154114+00:00"
     }
   ],
-  "last_price": 134.95,
-  "last_price_date": "2026-12-29"
+  "last_price": 137.5,
+  "last_price_date": "2026-12-30"
 }

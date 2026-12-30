@@ -2,7 +2,7 @@
   "ticker": "INTC",
   "name": "Intel",
   "sector": "semiconductors",
-  "last_updated": "2026-12-30T00:50:19.381349+00:00",
+  "last_updated": "2026-12-30T18:51:47.146462+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -958,8 +958,37 @@
       },
       "dedupe_key": "10df2bb43c846c63",
       "timestamp": "2026-12-22T18:28:56.326072+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (18.8%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 18.8,
+        "close": 56.64,
+        "low_52w": 36.82,
+        "high_52w": 142.35001
+      },
+      "dedupe_key": "f764e9f76407a63e",
+      "timestamp": "2026-12-30T18:51:47.146462+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-30",
+        "fires": false
+      },
+      "dedupe_key": "d941c85d25dd97e1",
+      "timestamp": "2026-12-30T18:51:47.146462+00:00"
     }
   ],
-  "last_price": 57.5,
-  "last_price_date": "2026-12-29"
+  "last_price": 56.64,
+  "last_price_date": "2026-12-30"
 }

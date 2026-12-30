@@ -2,7 +2,7 @@
   "ticker": "VZ",
   "name": "Verizon",
   "sector": "telecom",
-  "last_updated": "2026-12-30T00:50:19.413368+00:00",
+  "last_updated": "2026-12-30T18:51:47.179101+00:00",
   "signal_log": [
     {
       "category": "fundamental",
@@ -1336,8 +1336,23 @@
       },
       "dedupe_key": "ab902114c77f4759",
       "timestamp": "2026-12-24T18:02:35.897286+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "golden_cross",
+      "fires": false,
+      "description": "50/200 golden cross on 2026-12-30 but WITHOUT volume expansion (not yet confirmed).",
+      "details": {
+        "type": "golden_cross",
+        "cross_date": "2026-12-30",
+        "cross_index": 259,
+        "volume_expansion": false,
+        "fires": false
+      },
+      "dedupe_key": "54c77dbf7895058a",
+      "timestamp": "2026-12-30T18:51:47.179101+00:00"
     }
   ],
-  "last_price": 51.45,
-  "last_price_date": "2026-12-29"
+  "last_price": 51.26,
+  "last_price_date": "2026-12-30"
 }

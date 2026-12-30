@@ -1,10 +1,10 @@
 {
   "ticker": "AVGO",
-  "last_updated": "2026-12-30T00:50:28.277941+00:00",
+  "last_updated": "2026-12-30T18:51:56.427113+00:00",
   "has_thesis": false,
   "position": null,
   "price_vs_plan": {
-    "current_price": 397.98001,
+    "current_price": 393.82,
     "entry_price": null,
     "stop_price": null,
     "target_price": null,
@@ -14,20 +14,20 @@
     "atr_units_from_stop": null
   },
   "trend": {
-    "sma20": 359.16,
-    "sma20_slope_5d_pct": 6.48,
+    "sma20": 361.76,
+    "sma20_slope_5d_pct": 6.06,
     "price_vs_sma20": "above",
-    "sma50": 340.69,
-    "sma50_slope_5d_pct": 1.54,
+    "sma50": 341.88,
+    "sma50_slope_5d_pct": 1.68,
     "price_vs_sma50": "above",
-    "sma200": 370.09,
-    "sma200_slope_5d_pct": 0.41,
+    "sma200": 370.44,
+    "sma200_slope_5d_pct": 0.44,
     "price_vs_sma200": "above"
   },
   "volatility": {
-    "atr14": 16.45,
-    "atr14_pct_of_price": 4.13,
-    "realized_vol_20d_annualized_pct": 57.8
+    "atr14": 15.86,
+    "atr14_pct_of_price": 4.03,
+    "realized_vol_20d_annualized_pct": 55.91
   },
   "range": {
     "high_20d": 405.65,
@@ -36,15 +36,15 @@
     "low_60d": 278.0
   },
   "momentum": {
-    "rsi14": 64.61
+    "rsi14": 62.52
   },
   "volume": {
-    "up_down_volume_ratio_20d": 2.03
+    "up_down_volume_ratio_20d": 1.9
   },
   "consolidation": {
     "range_width_pct": 34.88,
-    "distance_from_high_pct": -1.89,
-    "distance_from_low_pct": 32.33
+    "distance_from_high_pct": -2.92,
+    "distance_from_low_pct": 30.95
   },
   "catalysts_and_review": {
     "next_earnings_date_approx": null,
@@ -55,7 +55,7 @@
   "fundamentals": {
     "forward_pe": 16.99006,
     "ev_ebitda_ttm": 34.56,
-    "implied_forward_eps": 23.4243,
+    "implied_forward_eps": 23.1794,
     "estimate_revision_direction": "insufficient_history",
     "estimate_revision_pct": null,
     "estimate_baseline_date": "2026-12-28",
@@ -63,7 +63,7 @@
   },
   "turtle": {
     "gate_open": false,
-    "n": 16.735,
+    "n": 16.305,
     "system1": {
       "state": {
         "state": {
@@ -121,21 +121,24 @@
                                                                                                                 "state": {
                                                                                                                   "state": {
                                                                                                                     "state": {
-                                                                                                                      "status": "open",
-                                                                                                                      "entry_date": "2026-11-12",
-                                                                                                                      "entry_price": 364.35999,
-                                                                                                                      "n_at_entry": 15.868631107223976,
-                                                                                                                      "exit_date": null,
-                                                                                                                      "exit_price": null,
-                                                                                                                      "outcome": null
+                                                                                                                      "state": {
+                                                                                                                        "status": "open",
+                                                                                                                        "entry_date": "2026-11-12",
+                                                                                                                        "entry_price": 364.35999,
+                                                                                                                        "n_at_entry": 15.868631107223976,
+                                                                                                                        "exit_date": null,
+                                                                                                                        "exit_price": null,
+                                                                                                                        "outcome": null
+                                                                                                                      },
+                                                                                                                      "signal": {
+                                                                                                                        "resolution": null,
+                                                                                                                        "entry_fired": true,
+                                                                                                                        "filtered": false,
+                                                                                                                        "entry_price": 364.35999,
+                                                                                                                        "system": "system1"
+                                                                                                                      }
                                                                                                                     },
-                                                                                                                    "signal": {
-                                                                                                                      "resolution": null,
-                                                                                                                      "entry_fired": true,
-                                                                                                                      "filtered": false,
-                                                                                                                      "entry_price": 364.35999,
-                                                                                                                      "system": "system1"
-                                                                                                                    }
+                                                                                                                    "signal": null
                                                                                                                   },
                                                                                                                   "signal": null
                                                                                                                 },
@@ -658,7 +661,10 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     "state": {
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       "state": {
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         "state": {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          "state": {},
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          "state": {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            "state": {},
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            "signal": null
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          },
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           "signal": null
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         },
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         "signal": null

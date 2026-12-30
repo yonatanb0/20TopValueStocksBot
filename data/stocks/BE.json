@@ -2,7 +2,7 @@
   "ticker": "BE",
   "name": "Bloom Energy",
   "sector": "clean_energy",
-  "last_updated": "2026-12-30T00:50:19.394247+00:00",
+  "last_updated": "2026-12-30T18:51:47.159735+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1002,8 +1002,39 @@
       },
       "dedupe_key": "32eec8b10d98dad4",
       "timestamp": "2026-12-29T19:21:45.733373+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator sell turn (value 0.763) -- watch closer, not a standalone trigger, invalidation level ~233.84.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "sell",
+        "value": 0.763,
+        "invalidation_level": 233.84,
+        "date": "2026-12-30",
+        "fires": false
+      },
+      "dedupe_key": "054f299d54bb2ff1",
+      "timestamp": "2026-12-30T18:51:47.159735+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-30",
+        "fires": false
+      },
+      "dedupe_key": "6a90da488d42b7b0",
+      "timestamp": "2026-12-30T18:51:47.159735+00:00"
     }
   ],
-  "last_price": 208.50999,
-  "last_price_date": "2026-12-29"
+  "last_price": 207.32,
+  "last_price_date": "2026-12-30"
 }
