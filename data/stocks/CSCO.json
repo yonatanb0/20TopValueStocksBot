@@ -2,7 +2,7 @@
   "ticker": "CSCO",
   "name": "Cisco",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-31T00:14:52.918199+00:00",
+  "last_updated": "2026-12-31T19:13:51.059250+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1689,8 +1689,24 @@
       },
       "dedupe_key": "a1e6bcf78191bf52",
       "timestamp": "2026-12-30T18:51:47.154114+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator sell turn (value 1.178) -- watch closer, not a standalone trigger, invalidation level ~140.4.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "sell",
+        "value": 1.178,
+        "invalidation_level": 140.4,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "ceb244bc4185480b",
+      "timestamp": "2026-12-31T19:13:51.059250+00:00"
     }
   ],
-  "last_price": 137.38,
-  "last_price_date": "2026-12-30"
+  "last_price": 134.32,
+  "last_price_date": "2026-12-31"
 }

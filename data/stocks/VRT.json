@@ -2,7 +2,7 @@
   "ticker": "VRT",
   "name": "Vertiv",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-31T00:14:52.928450+00:00",
+  "last_updated": "2026-12-31T19:13:51.070363+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1885,8 +1885,37 @@
       },
       "dedupe_key": "4a3ebbae2e1b2e90",
       "timestamp": "2026-12-30T18:51:47.162070+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (7.8%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 7.8,
+        "close": 176.1,
+        "low_52w": 158.77,
+        "high_52w": 379.935
+      },
+      "dedupe_key": "76a61828220b47bf",
+      "timestamp": "2026-12-31T19:13:51.070363+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "911bcc4a930cc088",
+      "timestamp": "2026-12-31T19:13:51.070363+00:00"
     }
   ],
-  "last_price": 180.58,
-  "last_price_date": "2026-12-30"
+  "last_price": 176.1,
+  "last_price_date": "2026-12-31"
 }

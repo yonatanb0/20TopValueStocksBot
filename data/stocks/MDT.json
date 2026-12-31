@@ -2,7 +2,7 @@
   "ticker": "MDT",
   "name": "Medtronic",
   "sector": "healthcare_medtech",
-  "last_updated": "2026-12-31T00:14:52.939481+00:00",
+  "last_updated": "2026-12-31T19:13:51.081817+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1301,8 +1301,38 @@
       },
       "dedupe_key": "ad5dd968247c7af5",
       "timestamp": "2026-12-30T18:51:47.170359+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": false,
+      "description": "Price touched demand zone ~92.38 (3 prior touches) -- watch for a close back above to confirm.",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 92.37666833333333,
+        "zone_touches": 3,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "d58f4b4b92ab420a",
+      "timestamp": "2026-12-31T19:13:51.081817+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "04a940796cc5a400",
+      "timestamp": "2026-12-31T19:13:51.081817+00:00"
     }
   ],
-  "last_price": 92.99,
-  "last_price_date": "2026-12-30"
+  "last_price": 92.31,
+  "last_price_date": "2026-12-31"
 }

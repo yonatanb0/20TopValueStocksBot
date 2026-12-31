@@ -2,7 +2,7 @@
   "ticker": "ETN",
   "name": "Eaton",
   "sector": "ai_data_center_infra",
-  "last_updated": "2026-12-31T00:14:52.932251+00:00",
+  "last_updated": "2026-12-31T19:13:51.074360+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1782,8 +1782,55 @@
       },
       "dedupe_key": "9f4645c35d169ad4",
       "timestamp": "2026-12-31T00:14:52.932251+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": true,
+      "description": "Price touched demand zone ~323.64 (2 prior touches) and closed back above it (reaction confirmed). Stop ~312.57, target ~358.21 (3:1 reward:risk).",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 323.64,
+        "zone_touches": 2,
+        "date": "2026-12-31",
+        "fires": true,
+        "stop_loss": 312.57,
+        "take_profit": 358.21,
+        "entry_reference_price": 323.98
+      },
+      "dedupe_key": "a4ed6641107c9d7c",
+      "timestamp": "2026-12-31T19:13:51.074360+00:00"
+    },
+    {
+      "category": "fundamental",
+      "type": "valuation_override_52w",
+      "fires": true,
+      "description": "Trading in bottom 20% of its 52-week range (12.8%) -- 'on sale' proxy, reevaluate regardless of macro gate.",
+      "details": {
+        "pct_of_52w_range": 12.8,
+        "close": 323.98,
+        "low_52w": 301.42999,
+        "high_52w": 478.0
+      },
+      "dedupe_key": "628f4d209a919ad0",
+      "timestamp": "2026-12-31T19:13:51.074360+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "e1c6237e6a6e59b4",
+      "timestamp": "2026-12-31T19:13:51.074360+00:00"
     }
   ],
-  "last_price": 331.14001,
-  "last_price_date": "2026-12-30"
+  "last_price": 323.98,
+  "last_price_date": "2026-12-31"
 }

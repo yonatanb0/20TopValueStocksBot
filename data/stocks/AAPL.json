@@ -2,7 +2,7 @@
   "ticker": "AAPL",
   "name": "Apple",
   "sector": "enterprise_tech",
-  "last_updated": "2026-12-31T00:14:52.915071+00:00",
+  "last_updated": "2026-12-31T19:13:51.055091+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -1136,8 +1136,23 @@
       },
       "dedupe_key": "bce7ef4185665fef",
       "timestamp": "2026-12-30T18:51:47.151715+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "demand_zone_reaction",
+      "fires": false,
+      "description": "Price touched demand zone ~340.99 (3 prior touches) -- watch for a close back above to confirm.",
+      "details": {
+        "type": "demand_zone_reaction",
+        "zone_level": 340.99333666666666,
+        "zone_touches": 3,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "45761acecfcd35d7",
+      "timestamp": "2026-12-31T19:13:51.055091+00:00"
     }
   ],
-  "last_price": 339.98001,
-  "last_price_date": "2026-12-30"
+  "last_price": 336.7,
+  "last_price_date": "2026-12-31"
 }

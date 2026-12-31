@@ -2,7 +2,7 @@
   "ticker": "MRVL",
   "name": "Marvell Technology",
   "sector": "semiconductors",
-  "last_updated": "2026-12-31T00:14:52.960747+00:00",
+  "last_updated": "2026-12-31T19:13:51.105457+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -943,8 +943,24 @@
       },
       "dedupe_key": "ce1bfd167045a32a",
       "timestamp": "2026-12-17T17:26:52.720320+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator sell turn (value 0.93) -- watch closer, not a standalone trigger, invalidation level ~169.66.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "sell",
+        "value": 0.93,
+        "invalidation_level": 169.66,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "4702be4702851cb0",
+      "timestamp": "2026-12-31T19:13:51.105457+00:00"
     }
   ],
-  "last_price": 157.96001,
-  "last_price_date": "2026-12-30"
+  "last_price": 154.57,
+  "last_price_date": "2026-12-31"
 }

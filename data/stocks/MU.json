@@ -2,7 +2,7 @@
   "ticker": "MU",
   "name": "Micron Technology",
   "sector": "semiconductors",
-  "last_updated": "2026-12-31T00:14:52.963599+00:00",
+  "last_updated": "2026-12-31T19:13:51.109113+00:00",
   "signal_log": [
     {
       "category": "technical",
@@ -951,8 +951,39 @@
       },
       "dedupe_key": "f4034896407785d2",
       "timestamp": "2026-12-30T18:51:47.188994+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "two_pole_turn",
+      "fires": false,
+      "description": "Two-Pole Oscillator sell turn (value 0.86) -- watch closer, not a standalone trigger, invalidation level ~740.25.",
+      "details": {
+        "type": "two_pole_turn",
+        "direction": "sell",
+        "value": 0.86,
+        "invalidation_level": 740.25,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "2e6d2e37243f6051",
+      "timestamp": "2026-12-31T19:13:51.109113+00:00"
+    },
+    {
+      "category": "technical",
+      "type": "distribution_and_trendline_break",
+      "fires": false,
+      "description": "EXIT WATCH: Uptrend trendline broken. One signal present -- watch closely.",
+      "details": {
+        "type": "distribution_and_trendline_break",
+        "distribution_volume": false,
+        "trendline_break": true,
+        "date": "2026-12-31",
+        "fires": false
+      },
+      "dedupe_key": "36cae28627324bcf",
+      "timestamp": "2026-12-31T19:13:51.109113+00:00"
     }
   ],
-  "last_price": 698.21997,
-  "last_price_date": "2026-12-30"
+  "last_price": 678.67,
+  "last_price_date": "2026-12-31"
 }
