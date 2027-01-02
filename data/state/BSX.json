@@ -1,6 +1,6 @@
 {
   "ticker": "BSX",
-  "last_updated": "2027-01-01T19:13:17.974347+00:00",
+  "last_updated": "2027-01-02T00:46:30.302833+00:00",
   "has_thesis": false,
   "position": null,
   "price_vs_plan": {
@@ -54,7 +54,7 @@
   },
   "fundamentals": {
     "forward_pe": 14.496919009914125,
-    "ev_ebitda_ttm": 15.8569,
+    "ev_ebitda_ttm": 16.0269,
     "implied_forward_eps": 3.1662,
     "estimate_revision_direction": "insufficient_history",
     "estimate_revision_pct": null,
@@ -74,21 +74,24 @@
                   "state": {
                     "state": {
                       "state": {
-                        "status": "open",
-                        "entry_date": "2026-12-24",
-                        "entry_price": 47.049999,
-                        "n_at_entry": 1.3826478684604813,
-                        "exit_date": null,
-                        "exit_price": null,
-                        "outcome": null
+                        "state": {
+                          "status": "open",
+                          "entry_date": "2026-12-24",
+                          "entry_price": 47.049999,
+                          "n_at_entry": 1.3826478684604813,
+                          "exit_date": null,
+                          "exit_price": null,
+                          "outcome": null
+                        },
+                        "signal": {
+                          "resolution": null,
+                          "entry_fired": true,
+                          "filtered": false,
+                          "entry_price": 47.049999,
+                          "system": "system1"
+                        }
                       },
-                      "signal": {
-                        "resolution": null,
-                        "entry_fired": true,
-                        "filtered": false,
-                        "entry_price": 47.049999,
-                        "system": "system1"
-                      }
+                      "signal": null
                     },
                     "signal": null
                   },
@@ -116,21 +119,24 @@
                   "state": {
                     "state": {
                       "state": {
-                        "status": "open",
-                        "entry_date": "2026-12-24",
-                        "entry_price": 47.049999,
-                        "n_at_entry": 1.3826478684604813,
-                        "exit_date": null,
-                        "exit_price": null,
-                        "outcome": null
+                        "state": {
+                          "status": "open",
+                          "entry_date": "2026-12-24",
+                          "entry_price": 47.049999,
+                          "n_at_entry": 1.3826478684604813,
+                          "exit_date": null,
+                          "exit_price": null,
+                          "outcome": null
+                        },
+                        "signal": {
+                          "resolution": null,
+                          "entry_fired": true,
+                          "filtered": false,
+                          "entry_price": 47.049999,
+                          "system": "system2"
+                        }
                       },
-                      "signal": {
-                        "resolution": null,
-                        "entry_fired": true,
-                        "filtered": false,
-                        "entry_price": 47.049999,
-                        "system": "system2"
-                      }
+                      "signal": null
                     },
                     "signal": null
                   },
